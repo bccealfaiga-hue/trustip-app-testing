@@ -1,0 +1,6 @@
+Options -Indexes 
+
+
+
+<!-- artinya kalau ada user yang buka folder app dan folder2 di dalamnya selama di dalam folder 
+itu tidak ada file index maka jangan tampilkan isi foldernya, block aksesnya -->

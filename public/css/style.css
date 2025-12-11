@@ -1,0 +1,76 @@
+.container-fluid {
+    padding-left: 20px;
+    padding-right: 30px;
+}
+
+.navbar-nav .nav-link {
+    margin-right: 20px; /* jarak antar menu */
+}
+
+.carousel-item img {
+      height: 400px;       /* Atur tinggi sesuai keinginan (misal: 300px, 400px, 500px) */
+      object-fit: cover;   /* Agar gambar dipotong rapi (crop) dan tidak gepeng */
+      object-position: center; /* Fokus gambar di tengah */
+    }
+
+.navbar-nav {
+    margin-left: 40px; /* kamu bisa ubah 20–100px sesuai selera */
+}
+
+
+/* Ubah warna background navbar */
+.navbar {
+    background-color: #007bff !important; /* biru bootstrap */
+}
+
+/* Ubah warna teks agar terlihat */
+.navbar .navbar-brand,
+.navbar .nav-link {
+    color: white !important;
+}
+
+/* Hover warna teks */
+.navbar .nav-link:hover {
+    color: #e5e5e5 !important;
+}
+
+
+/* Tombol Search jadi putih */
+.kolom_search .btn {
+    background-color: white !important;
+    color: #007bff !important;   /* warna teks biru agar jelas */
+    border-color: white !important;
+}
+
+/* Hover efek */
+.kolom_search .btn:hover {
+    background-color: #15cf37 !important; /* putih sedikit gelap */
+    color: #0056b3 !important;
+}
+
+/* --- PERBAIKAN PENTING DI SINI --- */
+
+/* 1. HAPUS height: 80%; yang lama. Ganti dengan ini: */
+.card {
+    height: 100%; /* Agar kartu mengisi penuh tinggi kolom pembungkusnya */
+    display: flex;
+    flex-direction: column;
+}
+
+/* 2. Atur Gambar Lebih Kecil & Rapi */
+.img-seragam {
+    height: 300px !important; /* Saya kecilkan dari 200px ke 150px */
+    width: 100%;
+    object-fit: cover; /* Gambar dipotong rapi (crop) */
+    object-position: center;
+}
+
+/* --- (Sisa CSS Navbar biarkan saja seperti sebelumnya) --- */
+.container-fluid { padding-left: 20px; padding-right: 30px; }
+.navbar-nav .nav-link { margin-right: 20px; }
+.navbar-nav { margin-left: 40px; }
+.navbar { background-color: #007bff !important; }
+.navbar .navbar-brand, .navbar .nav-link { color: white !important; }
+.navbar .nav-link:hover { color: #e5e5e5 !important; }
+.kolom_search .btn { background-color: white !important; color: #007bff !important; border-color: white !important; }
+.kolom_search .btn:hover { background-color: #15cf37 !important; color: #0056b3 !important; }
